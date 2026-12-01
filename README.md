@@ -2,7 +2,7 @@
 0.gh auth status
  -> Githubとの連携を確かめる
 
-1.基本は「保存（Ctrl＋S）」->「ステージ（git add ~）」->「コミット（git commit **-m "変更内容"**」
+1.基本は「保存（Ctrl＋S）」->「ステージ（git add ~）」->「コミット（git commit **-m "変更内容"**）」
  ↑コミットのコメントを忘れないこと。自分のためにも！！
 
 2.git add (.) or (ファイル名)
