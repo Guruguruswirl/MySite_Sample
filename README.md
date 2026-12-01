@@ -34,15 +34,15 @@
 * コンフリクト実験のためにfeature/skillsブランチを編集した後mainブランチに戻ったら、feature/skillsの編集が消えていた
   -> ブランチごとに表示される内容が変わるので、「今自分がどのブランチを編集しているか」に気を付けること
   <<<<<<< HEAD ←これが今いる側の内容
-  background: linear-gradient(transparent 60%, #FFD700 60%);
-=======
-  background: linear-gradient(transparent 60%, #FFB6C1 60%);
->>>>>>> feature/skills　←これが統合しようとした側の内容
+  <br>background: linear-gradient(transparent 60%, #FFD700 60%);
+<br>=======
+  <br>background: linear-gradient(transparent 60%, #FFB6C1 60%);
+<br>>>>>>>> feature/skills　←これが統合しようとした側の内容
 
 (base) PS C:\projects\GitLesson\kadai1_website> git log --oneline --graph --all
 * 8406d17 (HEAD -> main, tag: v1.0) README.mdを追記
-*   4ab3f4e feature/skillsブランチを統合（コンフリクト解消済）
-　　→この後feature/skillsブランチを削除
+* 4ab3f4e feature/skillsブランチを統合（コンフリクト解消済）
+　→この後feature/skillsブランチを削除
 |\  
 | * c07d0f0 マーカーの背景色をピンクに変更
 | * 22134ee 資格を追加したよ
